@@ -1,333 +1,401 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Navratri Priyadarshini - Product Designer & UX Researcher Portfolio">
-  <title>Navratri Priyadarshini - Product Designer & UX Researcher</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet">
-  <!-- External stylesheet: Kept strictly separated -->
-  <link rel="stylesheet" href="style.css?v=2">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navratri Priyadarshini — Product Designer &amp; UI/UX Designer</title>
+  <meta name="description" content="Navratri Priyadarshini — Product Designer & UI/UX Designer in India. Open to UI/UX & Product Design internships and junior roles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Montserrat:wght@600;700;800;900&family=Mukta:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/navratri-extras.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
 </head>
-
 <body>
-  <header class="nav">
-    <a class="logo" href="#home">navratri<span>.</span></a>
-    <nav>
-      <a href="#work">Case studies</a>
-      <a href="#approach">Approach</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="open" href="resume.pdf" target="_blank" rel="noopener noreferrer"><i></i> Resume &nearr;</a>
-    <button class="menu" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+  <!-- Sticky Shrinking Header -->
+  <header class="topbar" role="banner">
+    <div class="topbar__inner">
+      <a href="#top" class="topbar__brand wordmark" aria-label="Navratri Priyadarshini — Home">
+        <span class="wordmark__pill">Navratri</span>
+        <span class="wordmark__pill wordmark__pill--last">Priyadarshini</span>
+        <span class="wordmark__badge">Designer</span>
+      </a>
+
+      <nav class="topbar__nav" aria-label="Primary navigation">
+        <a href="#prizes" class="topbar__link">My Work</a>
+        <a href="#about" class="topbar__link">About</a>
+        <a href="#format" class="topbar__link">Process</a>
+        <a href="#schedule" class="topbar__link">Journey</a>
+        <a href="#sponsors" class="topbar__link">Skills</a>
+        <a href="https://navratri-portfolio.vercel.app/resume.pdf" target="_blank" rel="noopener noreferrer" class="topbar__link">Resume</a>
+        <span class="ist-badge"><span class="live-dot"></span><span class="ist-clock">--:-- IST</span></span>
+        <a href="#partner" class="topbar__cta">Contact</a>
+      </nav>
+
+      <button type="button" class="topbar__menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="topbar__menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div>
-        <p class="eyebrow">PRODUCT DESIGNER &middot; UX RESEARCHER</p>
-        <h1><span class="greeting">Hi, I'm Navratri <span class="wave">&#128075;</span></span> I turn complex user
-          problems into <em>thoughtful product experiences</em></h1>
-        <p class="lead"></p>
-        <div class="actions">
-          <a class="btn dark" href="#work">Explore case studies &rarr;</a>
-          <a class="btn light" href="#about">About me</a>
-        </div>
-        <div class="hero-note"><b>My lens:</b> problem &rarr; evidence &rarr; insight &rarr; product decision &rarr;
-          validation</div>
-      </div>
-      <div class="hero-photo">
-        <img src="navratri-profile.jpg" alt="Navratri Priyadarshini">
-        <div class="badge">PEOPLE<br>FIRST &middot;<br>PRODUCT<br>THINKING</div>
-      </div>
-    </section>
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-label="Mobile menu">
+    <a href="#prizes" class="mobile-drawer__link">My Work</a>
+    <a href="#about" class="mobile-drawer__link">About &amp; Story</a>
+    <a href="#format" class="mobile-drawer__link">Process</a>
+    <a href="#schedule" class="mobile-drawer__link">Journey</a>
+    <a href="#sponsors" class="mobile-drawer__link">Skills &amp; AI Tools</a>
+    <a href="https://navratri-portfolio.vercel.app/resume.pdf" target="_blank" rel="noopener noreferrer" class="mobile-drawer__link">Resume PDF</a>
+    <a href="#partner" class="mobile-drawer__cta">Contact</a>
+  </div>
 
-    <div class="ticker">
-      <span>USER RESEARCH</span><b>&middot;</b>
-      <span>PROBLEM FRAMING</span><b>&middot;</b>
-      <span>PRODUCT THINKING</span><b>&middot;</b>
-      <span>USER FLOWS</span><b>&middot;</b>
-      <span>USABILITY</span><b>&middot;</b>
-      <span>PROTOTYPING</span>
-    </div>
-
-    <section class="section" id="work">
-      <div class="head">
-        <div>
-          <p class="eyebrow"></p>
-          <h2>Every design decision,<br><em>needs a reason</em></h2>
-        </div>
-        <p>I look for the friction behind everyday interactions,
-          question assumptions, and use research to shape clearer user journeys
-        </p>
-      </div>
-
-      <article class="case featured">
-        <div class="case-visual rapido">
-          <small>01 &middot; INDEPENDENT PRODUCT CONCEPT</small>
-          <img src="rapido-home.png" alt="Rapido offline booking concept">
-        </div>
-        <div class="case-copy">
-          <div class="meta"><span>INDEPENDENT</span><span>2026</span></div>
-          <h3>When the network disappears, the journey shouldn't</h3>
-          <h4>Rapido &middot; No-Network Booking</h4>
-          <p class="question">How might a ride-booking product preserve continuity when internet connectivity is
-            unreliable?</p>
-          <div class="research-row">
-            <span><b>Problem</b> Connectivity can interrupt a time-sensitive booking</span>
-            <span><b>Focus</b> Continuity, fallback behaviour, trust and recovery</span>
+  <main id="top">
+    <!-- 1. Hero Section -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__frame surface-cream-grid">
+        <div class="hero__left">
+          <div class="hero__tags" aria-label="Role and availability">
+            <span class="hero__tag hero__tag--green">PRODUCT</span>
+            <span class="hero__tag hero__tag--cobalt">UI/UX DESIGNER</span>
+            <span class="hero__tag hero__tag--crimson">INDIA</span>
           </div>
-          <div class="tags">
-            <span>Problem framing</span>
-            <span>User flow</span>
-            <span>Edge cases</span>
-            <span>Concept validation</span>
-          </div>
-          <button class="link case-btn" data-id="rapido">Read case study &rarr;</button>
-        </div>
-      </article>
 
-      <div class="two-grid">
-        <article class="case">
-          <div class="case-visual basket">
-            <div class="assignment-card">
-              <small>TUTEDUDE &middot; ASSIGNMENT 01</small>
-              <strong>Clean<br>Basket</strong>
-              <span>Service experience</span>
-            </div>
-          </div>
-          <div class="case-copy">
-            <div class="meta"><span>Tutedude &middot; First Assignment</span><span>2026</span></div>
-            <h3>Designing a laundry service around a busy user's routine</h3>
-            <p class="question">How can booking, provider information, tracking and payment feel simple for hostel/PG
-              residents and working professionals?</p>
-            <div class="research-row">
-              <span><b>Focus</b> Service journey and task clarity</span>
-              <span><b>Output</b> Flows, wireframes, prototype and UI</span>
-            </div>
-            <div class="tags">
-              <span>User journey</span>
-              <span>Information architecture</span>
-              <span>Wireframes</span>
-              <span>Prototype</span>
-            </div>
-            <a class="link" target="_blank" rel="noopener noreferrer"
-              href="https://www.figma.com/design/vBNCNYTe5acsMlYYx1tgrr/ASSIGNMENT?node-id=236-2&t=zNX2DVzEiHweLDHQ-1">View
-              working file &rarr;</a>
-            <button class="link case-btn" data-id="basket">Read case study &rarr;</button>
-          </div>
-        </article>
+          <h1 class="hero__title">
+            NAVRATRI<br />PRIYADARSHINI
+            <svg class="hero__burst" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 2l3.8 11.4 10.6-5.8-5.4 10.8 12 .8-10.2 6.6 8.2 8.8-11.8-2.2 1.2 11.8-8.4-8.4-8.4 8.4 1.2-11.8-11.8 2.2 8.2-8.8L3 19.2l12-.8-5.4-10.8 10.6 5.8z" fill="#141414" stroke="#ffc60b" stroke-width="2.5" stroke-linejoin="round"/>
+            </svg>
+          </h1>
 
-        <article class="case">
-          <div class="case-visual world">
-            <div class="globe">
-              <i></i><i></i><i></i>
-              <div class="world-card">
-                <small>WORLD WATCH</small>
-                <b>Discover.<br>Understand.<br>Act.</b>
+          <p class="hero__lead">
+            Hi, I’m Navratri 👋 — I’ve always been drawn to solving real-world problems — whether through administration or finding creative ways to make things better...
+          </p>
+
+          <div class="hero__ticket" aria-label="Highlights">
+            <div class="hero__ticket-inner">
+              <div class="hero__ticket-cell">
+                <span class="hero__ticket-main">4</span>
+                <span class="hero__ticket-sub">UX CASE STUDIES</span>
+              </div>
+              <div class="hero__ticket-cell">
+                <span class="hero__ticket-main hero__ticket-main--accent">PAYTM</span>
+                <span class="hero__ticket-sub">FINAL STAGE · 2026</span>
+              </div>
+              <div class="hero__ticket-cell">
+                <span class="hero__ticket-main">TUTEDUDE</span>
+                <span class="hero__ticket-sub">UI/UX DESIGN INTERN</span>
               </div>
             </div>
-            <small>03 &middot; INDEPENDENT RESEARCH &middot; IN PROGRESS</small>
           </div>
-          <div class="case-copy">
-            <div class="meta"><span>INDEPENDENT</span><span>IN PROGRESS</span></div>
-            <h3>Making complex crisis information easier to navigate</h3>
-            <p class="question">How might people discover a crisis, understand its context and move toward meaningful
-              support without being overwhelmed?</p>
-            <div class="research-row">
-              <span><b>Focus</b> Information architecture and discovery.</span>
-              <span><b>Output</b> Research, structure and product concept.</span>
-            </div>
-            <div class="tags">
-              <span>UX research</span>
-              <span>IA</span>
-              <span>Information design</span>
-              <span>Location discovery</span>
-            </div>
-            <a class="link" target="_blank" rel="noopener noreferrer"
-              href="https://www.figma.com/design/PZkMjLAw8za4glJFJPIoPV/World-Watch-%E2%80%94-UX-Research?node-id=1-19&t=zNX2DVzEiHweLDHQ-1">View
-              research file &rarr;</a>
-            <button class="link case-btn" data-id="world">Read case study &rarr;</button>
-          </div>
-        </article>
-      </div>
 
-      <article class="case featured">
-        <div class="case-visual paytm">
-          <small>04 &middot; PAYTM DESIGN COMPETITION &middot; 2026</small>
-          <div class="paytm-story">
-            <div class="paytm-logo-wrapper">
-              <img src="paytm-logo.svg" alt="Paytm Logo" class="paytm-logo-img">
-            </div>
-            <div class="voice-circle">VOICE<br><span>&darr;</span><br>P2P</div>
-            <div class="voice-flow">
-              <span>Speak</span><b>&rarr;</b><span>Review</span><b>&rarr;</b><span>Authenticate</span><b>&rarr;</b><span>Sent</span>
-            </div>
+          <div class="hero__cta-wrap hero__cta-row">
+            <a href="#prizes" class="btn-3d">
+              <img src="assets/icons/flower.svg" alt="" class="btn-3d__flower" aria-hidden="true" />
+              <span>View My Work ↓</span>
+              <img src="assets/icons/flower.svg" alt="" class="btn-3d__flower" aria-hidden="true" />
+            </a>
+            <a href="https://navratri-portfolio.vercel.app/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-3d btn-3d--outline">
+              <span>Open Resume PDF ↗</span>
+            </a>
           </div>
         </div>
-        <div class="case-copy">
-          <div class="meta">
-            <span>DESIGN COMPETITION</span>
-            <span>2026</span>
-          </div>
-          <h3>Payments should speak your Language.</h3>
-          <h4>Speak. Confirm. Sent.</h4>
-          <p class="question">How might P2P payments become faster without removing the user's control, trust or
-            security?</p>
-          <div class="research-row">
-            <span><b>Evidence</b> A quick user conversation surfaced friction before payment</span>
-            <span><b>Insight</b> The hard part was getting to the payment, not the payment itself</span>
-          </div>
-          <div class="tags">
-            <span>User conversation</span>
-            <span>Voice UX</span>
-            <span>Trust & safety</span>
-            <span>Concept testing</span>
-          </div>
-          <a class="link" target="_blank" rel="noopener noreferrer"
-            href="https://www.figma.com/design/WAlpmfjSmprne8mRamOUmZ/Untitled?node-id=170-48&t=zNX2DVzEiHweLDHQ-1">View
-            working file &rarr;</a>
-          <button class="link case-btn" data-id="paytm">Read case study &rarr;</button>
-        </div>
-      </article>
-    </section>
 
-    <section class="approach" id="approach">
-      <div class="section">
-        <div class="head">
-          <div>
-            <p class="eyebrow">02 / HOW I THINK</p>
-            <h2>Research is not a step<br><em>It's the lens</em></h2>
-          </div>
-          <p>My role sits between understanding people and shaping the product. I care about why a problem exists before
-            deciding what should be built</p>
-        </div>
-        <div class="principles">
-          <div>
-            <b>01</b>
-            <h3>Frame the right problem</h3>
-            <p>Separate the user's actual need from the first solution that comes to mind</p>
-          </div>
-          <div>
-            <b>02</b>
-            <h3>Look for evidence</h3>
-            <p>Use conversations, journeys, observations and usability signals to reduce assumptions</p>
-          </div>
-          <div>
-            <b>03</b>
-            <h3>Turn insight into decisions</h3>
-            <p>Translate what we learn into flows, priorities, information structure and product behaviour</p>
-          </div>
-          <div>
-            <b>04</b>
-            <h3>Validate the experience</h3>
-            <p>Prototype, test and iterate so the final experience reflects what people actually need</p>
-          </div>
+        <div class="hero__right">
+          <aside class="hero-portrait-card stamp-frame" aria-label="Portfolio card">
+            <div class="hero-portrait-card__inner">
+              <span class="hero-portrait-card__tag">PORTFOLIO</span>
+              <div class="hero-portrait-card__img-wrap">
+                <img src="assets/images/cover.jpg" alt="Navratri Priyadarshini" class="hero-portrait-card__img" />
+              </div>
+              <h2 class="hero-portrait-card__name"><mark>Navratri</mark> <mark>Priyadarshini</mark></h2>
+              <p class="hero-portrait-card__role">Product Designer &amp; UI/UX Designer</p>
+              <span class="hero-portrait-card__pill">Open to Work · India</span>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="section about" id="about">
-      <div class="about-photo">
-        <img src="navratri-profile.jpg" alt="Navratri Priyadarshini">
-      </div>
-      <div>
-        <p class="eyebrow">03 / ABOUT ME</p>
-        <h2>Curious about<br><em>people, systems & products</em></h2>
-        <p class="about-text">I'm a product-focused designer with a strong interest in UX research. I enjoy
-          understanding behaviour, finding friction and translating messy problems into clearer product experiences</p>
-        <p class="about-text">My recent work has made me especially interested in trust, accessibility, constrained
-          connectivity, information-heavy products and everyday tasks that should feel effortless</p>
-        <div class="skills">
-          <span>User Research</span>
-          <span>Interviews</span>
-          <span>User Journeys</span>
-          <span>User Flows</span>
-          <span>Information Architecture</span>
-          <span>Wireframing &amp; Prototyping</span>
-          <span>Usability Testing</span>
-          <span>Design Systems</span>
-          <span>Figma &amp; Auto Layout</span>
-          <span>HTML &amp; CSS</span>
-          <span>Responsive Design</span>
-          <span>Accessibility</span>
+    <!-- 2. Selected Work (4 Case Studies with Filter Tabs) -->
+    <section id="prizes" class="work-band" aria-labelledby="selected-work-heading">
+      <div class="work-band__aura" aria-hidden="true"></div>
+      <img src="assets/icons/corner-flower.svg" alt="" class="corner-flower corner-flower--bl" aria-hidden="true" />
+      <img src="assets/icons/corner-flower.svg" alt="" class="corner-flower corner-flower--br" aria-hidden="true" />
+
+      <div class="section-head">
+        <div class="section-head__row">
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider" aria-hidden="true" />
+          <h2 id="selected-work-heading" class="section-head__title">Selected Work</h2>
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider section-head__divider--right" aria-hidden="true" />
         </div>
+        <p class="section-head__sub">Selected Product &amp; UX Case Studies.</p>
       </div>
+
+      <div class="work-filters" role="tablist" aria-label="Filter projects">
+        <button type="button" class="work-filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All (4)</button>
+        <button type="button" class="work-filter-btn" data-filter="product" role="tab" aria-selected="false">Product Design</button>
+        <button type="button" class="work-filter-btn" data-filter="research" role="tab" aria-selected="false">UX Research</button>
+        <button type="button" class="work-filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile App</button>
+      </div>
+
+      <div class="work-band__stamps work-band__stamps--four" aria-label="Case studies"></div>
     </section>
 
-    <section class="experience">
-      <div>
-        <p class="eyebrow">04 / EXPERIENCE &middot; EDUCATION</p>
-        <h2>Learning by<br><em>building</em></h2>
-      </div>
-      <div class="timeline">
-        <div>
-          <small>MAY 2026 - SEPT 2026</small>
-          <h3>UI/UX Design Intern &middot; Tutedude</h3>
-          <p>Worked on user-centered assignments, user flows, wireframes, prototypes and UI screens, iterating designs
-            from feedback and usability considerations</p>
-        </div>
-        <div>
-          <small>2026</small>
-          <h3>Independent Product &amp; UX Work</h3>
-          <p>Rapido offline booking and World Watch research-led platform concept, with emphasis on problem framing,
-            information structure and real-world constraints</p>
-        </div>
-        <div>
-          <small>2026</small>
-          <h3>Paytm Design Competition</h3>
-          <p>Voice-first P2P payment concept based on a user conversation, with a strong focus on trust, confirmation
-            and secure authentication</p>
-        </div>
-        <div>
-          <small>EDUCATION &amp; CERTIFICATIONS</small>
-          <h3>Education &amp; Credentials</h3>
-          <p><strong>Rani Durgavati Vishwavidyalaya, Jabalpur</strong> - Graduation (First Division, 2020 - 2023)
+    <!-- 3. About Me (Sky Blue Graph Paper + Navratri's Real Photo + Auto-Rickshaw) -->
+    <section id="about" class="about surface-sky-grid" aria-labelledby="about-heading">
+      <div class="about__inner">
+        <div class="about__copy">
+          <h2 id="about-heading" class="about__heading">
+            <span class="about__namaste">नमस्ते!</span> HI, I’M NAVRATRI
+          </h2>
+          <p>
+            I'm a product-focused UI/UX designer who loves understanding users. I enjoy understanding behaviour, finding friction and translating messy problems into clearer product experiences.
           </p>
-          <p><strong>UI/UX Design Certification</strong> - Tutedude (IIT Delhi Initiative, Sept 2026)</p>
-          <p><strong>Business Branding Certification</strong> - Coursera (May 2026)</p>
+          <p>
+            Curious about people, systems &amp; products — moving from studying public systems during UPSC preparation (2023 to March 2026) to designing clearer experiences for the people inside them.
+          </p>
+          <h3 style="font-family:var(--font-display); font-size:16px; font-weight:800; color:var(--ink); text-transform:uppercase; margin-top:20px;">How I think</h3>
+          <ol class="think-list">
+            <li>Frame the right problem</li>
+            <li>Look for evidence</li>
+            <li>Turn insight into decisions</li>
+            <li>Validate the experience</li>
+          </ol>
+        </div>
+        <div class="about__art-wrap">
+          <div class="about-photo-frame stamp-frame">
+            <img src="assets/images/intro.jpg" alt="Navratri Priyadarshini" class="about-photo-frame__img" />
+          </div>
+        </div>
+      </div>
+
+      <img src="assets/images/girl-cycling.jpg" alt="" class="about__auto ink-multiply" aria-hidden="true" />
+    </section>
+
+    <!-- 4. Sticky Delhi Metro Express Track: UPSC -> Design & Research -->
+    <section id="format" class="skills surface-cream-grid" aria-labelledby="skills-heading">
+      <div class="skills__sticky surface-cream-grid">
+        <div class="section-head">
+          <div class="section-head__row">
+            <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider" aria-hidden="true" />
+            <h2 id="skills-heading" class="section-head__title">UPSC ➔ Design &amp; Research</h2>
+            <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider section-head__divider--right" aria-hidden="true" />
+          </div>
+          <p class="section-head__sub">From studying systems to designing them.</p>
+        </div>
+
+        <div class="skills__track-wrap" aria-hidden="true">
+          <img src="assets/images/delhi-metro.jpg" alt="" class="skills__metro ink-multiply" />
+          <div class="skills__rail"></div>
+        </div>
+
+        <div class="skills__cards-viewport">
+          <div class="skills__cards-track"></div>
+        </div>
+
+        <p class="skills__foot">Left UPSC Station (2023–Mar 2026) · Now at Design &amp; Research Station (2026 ✷)</p>
+      </div>
+    </section>
+
+    <!-- 5. Journey Split-Flap Departure Board -->
+    <section id="schedule" class="journey surface-burgundy-grid" aria-labelledby="journey-heading">
+      <img src="assets/icons/corner-flower.svg" alt="" class="corner-flower corner-flower--tl" aria-hidden="true" />
+      <img src="assets/icons/corner-flower.svg" alt="" class="corner-flower corner-flower--tr" aria-hidden="true" />
+
+      <div class="section-head">
+        <div class="section-head__row">
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider" aria-hidden="true" />
+          <h2 id="journey-heading" class="section-head__title section-head__title--light">The Journey So Far</h2>
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider section-head__divider--right" aria-hidden="true" />
+        </div>
+        <p class="section-head__sub section-head__sub--yellow">From UPSC preparation to UI/UX &amp; Product Design.</p>
+      </div>
+
+      <div class="board" role="region" aria-label="Experience timeline departure board">
+        <span class="board__screw board__screw--tl" aria-hidden="true"></span>
+        <span class="board__screw board__screw--tr" aria-hidden="true"></span>
+        <span class="board__screw board__screw--bl" aria-hidden="true"></span>
+        <span class="board__screw board__screw--br" aria-hidden="true"></span>
+
+        <div class="board__headers" aria-hidden="true">
+          <span>WHEN</span>
+          <span>WHERE &amp; WHAT</span>
+        </div>
+        <div class="board__rows"></div>
+      </div>
+    </section>
+
+    <!-- 3-Frame Polaroid Story Reel ("From UPSC to UX") -->
+    <section class="story-reel-section surface-cream-grid" aria-labelledby="story-heading">
+      <div class="section-head">
+        <div class="section-head__row">
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider" aria-hidden="true" />
+          <h2 id="story-heading" class="section-head__title">From UPSC to UX</h2>
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider section-head__divider--right" aria-hidden="true" />
+        </div>
+      </div>
+      <div class="story-reel-grid" id="story-reel"></div>
+      <p class="story-quote">“From studying systems to designing for the people inside them.”</p>
+    </section>
+
+    <!-- 6. Skills & AI Tools (3D-Flippable Stamp Cards + Chip Clouds) -->
+    <section id="sponsors" class="toolkit" aria-labelledby="toolkit-heading">
+      <div class="section-head">
+        <div class="section-head__row">
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider" aria-hidden="true" />
+          <h2 id="toolkit-heading" class="section-head__title">Skills &amp; Tools</h2>
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider section-head__divider--right" aria-hidden="true" />
+        </div>
+        <p class="section-head__sub">Apps I design, map &amp; prototype with.</p>
+      </div>
+
+      <div class="toolkit__grid" aria-label="Design and AI tools"></div>
+      <p class="toolkit__hint">Click any stamp to flip it</p>
+
+      <div class="skills-chips-wrap">
+        <div class="skills-chips-box">
+          <p class="skills-chips-label">CORE UX &amp; PRODUCT SKILLS</p>
+          <div class="chip-cloud" id="core-ux-chips"></div>
+        </div>
+        <div class="skills-chips-box skills-chips-box--ai">
+          <p class="skills-chips-label">AI TOOLS &amp; VIBE CODING</p>
+          <div class="chip-cloud" id="ai-tools-chips"></div>
+          <p class="ai-note">I use AI as an execution tool. The concepts, research questions and design decisions are mine.</p>
         </div>
       </div>
     </section>
 
-    <section class="contact" id="contact">
-      <p class="eyebrow">05 / CONTACT</p>
-      <h2>Have a user problem<br>worth <em>exploring?</em></h2>
-      <p>I'm open to junior Product Design and UX Research roles, and ready to create meaningful impact through
-        real-world product work</p>
-      <div class="social">
-        <a target="_blank" rel="noopener noreferrer"
-          href="https://www.linkedin.com/in/navratri-priyadarshini-81b45b280">LinkedIn &nearr;</a>
-        <a href="mailto:pnavratri@gmail.com">Email &nearr;</a>
-        <span class="location-badge">&bull;India</span>
+    <!-- 7. Experience, Education & Certifications (Interactive FAQ Accordion) -->
+    <section id="faqs" class="faq surface-cream-grid" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <div class="section-head__row">
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider" aria-hidden="true" />
+          <h2 id="faq-heading" class="section-head__title">Resume &amp; Education</h2>
+          <img src="assets/icons/pink-divider.svg" alt="" class="section-head__divider section-head__divider--right" aria-hidden="true" />
+        </div>
+      </div>
+
+      <div class="faq__mobile-banner">
+        <p><strong>OPEN TO WORK</strong> · UI/UX &amp; Product Design internships and junior roles in India.</p>
+        <a href="https://navratri-portfolio.vercel.app/resume.pdf" target="_blank" rel="noopener noreferrer">Open Resume PDF ↗</a>
+      </div>
+
+      <div class="faq__list"></div>
+    </section>
+
+    <!-- 8. Contact Shutter Card (with Navratri's work.jpg, Email Copy, Chai & Samosa) -->
+    <section id="partner" class="partner" aria-labelledby="partner-heading">
+      <div class="partner__card">
+        <img src="assets/icons/corner-flower.svg" alt="" class="partner__corner partner__corner--tl" aria-hidden="true" />
+        <img src="assets/icons/corner-flower.svg" alt="" class="partner__corner partner__corner--tr" aria-hidden="true" />
+        <img src="assets/icons/corner-flower.svg" alt="" class="partner__corner partner__corner--br" aria-hidden="true" />
+        <img src="assets/icons/corner-flower.svg" alt="" class="partner__corner partner__corner--bl" aria-hidden="true" />
+
+        <div class="shutter" aria-hidden="true"></div>
+
+        <div class="partner__grid">
+          <div class="partner__content">
+            <h2 id="partner-heading" class="partner__title">
+              HAVE A USER PROBLEM <span class="partner__title-accent">WORTH EXPLORING?</span>
+            </h2>
+            <p class="partner__sub">
+              I'm open to UI/UX &amp; Product Design internships as well as junior Product Designer and UI/UX Designer roles.
+            </p>
+            <div class="partner__actions">
+              <button type="button" class="btn-3d btn-3d--black" id="copy-email-btn" data-email="pnavratri@gmail.com">
+                <img src="assets/icons/flower.svg" alt="" class="btn-3d__flower" aria-hidden="true" />
+                <span>Copy Email · pnavratri@gmail.com</span>
+              </button>
+              <a href="mailto:pnavratri@gmail.com" class="btn-3d">Email me ↗</a>
+            </div>
+            <div class="partner__sub-links">
+              <a href="https://navratri-portfolio.vercel.app/resume.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+              <a href="https://www.linkedin.com/in/navratri-priyadarshini-81b45b280" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <div class="partner__portrait">
+            <img src="assets/images/work.jpg" alt="Navratri Priyadarshini" />
+          </div>
+        </div>
+
+        <div class="snacks">
+          <button type="button" class="snack snack__chai" aria-label="Kulhad chai — click for hot steam">
+            <span class="snack__steam" aria-hidden="true"><span></span><span></span><span></span></span>
+            <img src="assets/images/kulhad-chai.jpg" alt="" class="snack__chai-img ink-multiply" />
+          </button>
+          <button type="button" class="snack snack__samosa" aria-label="Litti chokha — click to take a bite">
+            <img src="assets/images/litti-chokha.jpg" alt="" class="snack__samosa-img ink-multiply" />
+          </button>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <span>&copy; 2026 Navratri Priyadarshini</span>
-    <span>Product thinking &middot; Research &middot; Design</span>
+  <!-- Footer with Multiplayer Cursors & Monumental Wordmark -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-cursors" aria-hidden="true"></div>
+
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div>
+          <a href="#top" class="wordmark" aria-label="Navratri Priyadarshini">
+            <span class="wordmark__pill">Navratri</span>
+            <span class="wordmark__pill wordmark__pill--last">Priyadarshini</span>
+            <span class="wordmark__badge">Designer</span>
+          </a>
+          <p class="footer__tagline">Product Designer &amp; UI/UX Designer · India · <span class="ist-clock">--:-- IST</span></p>
+        </div>
+
+        <div class="footer__cols">
+          <div>
+            <h3 class="footer__col-title">Explore</h3>
+            <ul class="footer__list">
+              <li><a href="#prizes" class="footer__link">My Work</a></li>
+              <li><a href="#about" class="footer__link">About &amp; Story</a></li>
+              <li><a href="https://navratri-portfolio.vercel.app/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer__link">Resume PDF</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Say hello</h3>
+            <ul class="footer__list">
+              <li><a href="mailto:pnavratri@gmail.com" class="footer__link">pnavratri@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/navratri-priyadarshini-81b45b280" target="_blank" rel="noopener noreferrer" class="footer__link">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Case Studies</h3>
+            <ul class="footer__list">
+              <li><a href="work/rapido/index.html" class="footer__link">Rapido · No-Network</a></li>
+              <li><a href="work/cleanbasket/index.html" class="footer__link">Clean Basket</a></li>
+              <li><a href="work/worldwatch/index.html" class="footer__link">World Watch</a></li>
+              <li><a href="work/paytm/index.html" class="footer__link">Paytm · Voice P2P</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__giant-name" aria-hidden="true" style="font-size:clamp(34px, 9.2vw, 132px);">
+        NAVRATRI<br />PRIYADARSHINI
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Navratri Priyadarshini ✷ · All rights reserved · India · <span class="ist-clock">--:-- IST</span></span>
+        <button type="button" class="footer__top-btn" id="back-top-btn">Back to Top ↑</button>
+      </div>
+      <p class="footer__legal">
+        All original case studies, UI explorations, copy, and personal photography are © 2026 Navratri Priyadarshini and may not be reproduced or redistributed without written permission. Independent concepts &amp; competition entries (Rapido, Paytm) are non-commercial showcases; third-party brand names and trademarks belong to their respective owners.
+      </p>
+    </div>
   </footer>
 
-  <!-- Case Study Detail Modal -->
-  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
-    <div class="modal-box">
-      <button class="close" id="modal-close" aria-label="Close modal">&times;</button>
-      <p class="eyebrow" id="ml"></p>
-      <h2 id="mt"></h2>
-      <p id="md"></p>
-      <div id="mc"></div>
-    </div>
-  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- External script: Kept strictly separated -->
-  <script src="script.js"></script>
+  <script type="module" src="js/pages/home.js"></script>
 </body>
-
 </html>

@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Base Reset, Surfaces & Accessibility Helpers
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--yellow);
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 500;
+  color: var(--ink);
+  background-color: var(--yellow);
+  line-height: 1.5;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--brand-blue);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Graph Paper Surface Utilities */
+.surface-cream-grid {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+.surface-sky-grid {
+  background-color: var(--sky);
+  background-image:
+    linear-gradient(to right, var(--sky-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--sky-grid) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+.surface-burgundy-grid {
+  background-color: var(--sched-bg);
+  background-image:
+    linear-gradient(to right, var(--sched-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--sched-grid) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+/* Multiply blend removes pure #FFFFFF background cleanly onto graph paper */
+.ink-multiply {
+  mix-blend-mode: multiply;
+  filter: brightness(1.03) contrast(1.04);
+}
+
+section[id] {
+  scroll-margin-top: 72px;
+}
